@@ -19,6 +19,8 @@ Backend	FastAPI (Python)
 Tooling	Git, npm, venv
 Project Structure
 text
+
+
 gated_AI_coding_scaffold/
 ├── backend/            # FastAPI application
 │   ├── main.py         # API entry point
